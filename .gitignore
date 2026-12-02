@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+app.db
+encryption.key
+storage/*
+!storage/.gitkeep
